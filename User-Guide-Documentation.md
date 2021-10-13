@@ -1,1 +1,1 @@
-This page will be completed
+This page will be completed when application UI get ready.
