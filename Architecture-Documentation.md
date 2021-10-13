@@ -32,6 +32,6 @@ we developed the site by MVC as a client app just to show programmers how they c
 
 - **Web.Common**: This layer is to share items between all presentation layers. like base controllers, authentication services, components and so on
 
-- **Tests **: This layer is to make unit and ui tests and it has some layers to test application and presentation layer.
+- **Tests**: This layer is to make unit and ui tests and it has some layers to test application and presentation layer.
 
 
