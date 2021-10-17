@@ -70,12 +70,12 @@ Operators are admin panel users. They can manage all data about the app in admin
 - First name, last name, phone number, password and email are required
 - Email needs to validate
 - Email uses as UserName to login
-- Operator can Have some Roles
+- Operator can have some Roles
 
 ### Role
 Role is used to specify admin panel operator's access level. There are some important rules about roles:
 - Name is required
-- Role can Have some Permissions
+- Role can have some Permissions
 
 ### Role Permission
 Each permission refer to a feature in admin panel that operator can use it to do something. There are some important rules about permissions:
