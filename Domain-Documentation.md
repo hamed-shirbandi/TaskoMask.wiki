@@ -6,7 +6,7 @@ I need to first create an organization then create some projects in it, every pr
 By the customer needing, we recognized some entities and their rules as below and we separate them as 2 section: **Website **and **Admin panel**
 
 ## Website
-Website means the public side of application that use by end users. it is the main part of business and we have a simple ER diagram to show the relations between entities but consider that we want to implement a NoSQL database so it can be different, it's just to get more knowledge about domain. We will explain more about them in the following.
+Website means the public side of application that use by end users. it is the main part of business. We have a simple ER diagram to show the relations between entities but consider that we want to implement a NoSQL database so it can be different if you have a relational vision, it's just to get more knowledge about domain. We will explain more about them in the following.
 
 ![Er-0](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Er-0.jpg)
 
@@ -61,7 +61,7 @@ As we said, members can invite another member to have access to their account so
 - Just account owner can delete an invited member or update invited member's permissions
 
 ## Admin panel
-Admin panel means the private side of application that use by admins to manage the whole data in the app. it uses to manage members or reporting and so on. we have a simple ER diagram to show the relations between entities but consider that we want to implement a NoSQL database so it can be different, it's just to get more knowledge about domain. We will explain more about them in the following.
+Admin panel means the private side of application that use by admins to manage the whole data in the app. It uses to manage members or reporting and so on. We have a simple ER diagram to show the relations between entities but consider that we want to implement a NoSQL database so it can be different if you have a relational vision, it's just to get more knowledge about domain. We will explain more about them in the following.
 
 ![Er-1](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Er-1.jpg)
 
@@ -79,6 +79,7 @@ Role is used to specify admin panel operator's access level. There are some impo
 
 ### Role Permission
 Each permission refer to a feature in admin panel that operator can use it to do something. There are some important rules about permissions:
-- Name, SystemName and GroupName is required. Name is for display, SystemName is for using in the code as access filters and GroupName is just to categorize permissions to display.
+- Name, SystemName and GroupName are required. Name is for display, SystemName is for using in the code as access filters and GroupName is just to categorize permissions to display.
 
-
+## Attention
+This is an open source project an some times it can have some differences between docs and the source so if you had a problem please tell us in issues or feel free to fix it by a pull request
