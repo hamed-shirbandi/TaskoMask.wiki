@@ -1,6 +1,6 @@
 
 ## TaskoMask Application Architecture
-![](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/onionarchitecture.png)
+![onionarchitecture](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/onionarchitecture.png)
 
 We follow Onion Architecture so generally we have following layers:
 - Domain (Domain & Domain.Core)
@@ -34,4 +34,8 @@ we developed the site by MVC as a client app just to show programmers how they c
 
 - **Tests**: This layer is to make unit and ui tests and it has some layers to test application and presentation layer.
 
-
+## Pipelines
+### Command Request Pipeline
+![cmd pipeline](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/cmd-req-pipeline-0.jpg)
+### Query Request Pipeline
+![query pipeline](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/query-req-pipeline-0.jpg)
