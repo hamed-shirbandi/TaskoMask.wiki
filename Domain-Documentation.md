@@ -1,6 +1,6 @@
 # Project subject
 Customer wants an application to let people manage their tasks so people can freely register an account and define their tasks to manage them by the app. this is the whole of scenario that the customer told us:
-I need to first create an organization then create some projects in it, every project must have some boards and every boards can have some cards. I need to define my tasks in that cards and then move the tasks between them. I also need to add any other people to my account as team member and mange their permissions to see and perform changes to boards.
+I need to first create an organization then create some projects in it, every project must have some boards and every boards can have some cards. I need to define my tasks in that cards and then move the tasks between them. I also need to add any other people to my account as team member and mange their accessibilities to see and perform changes to boards.
 
 # About objects
 By the customer needing, we recognized some entities and their rules as below and we separate them as 2 section: **Website **and **Admin panel**
@@ -54,11 +54,12 @@ Each card can have some tasks and members who have access to the boards can add 
 - Just organization owner can delete tasks
 
 
-### Member Permission
-As we said, members can invite another member to have access to their account so they must specify the level of access for invited member. Access level means what boards the invited member can have access. There are some important rules about permissions:
-- Just account owner can invite new members to account
-- By default, the account owner has access to all boards in all projects in all organizations
-- Just account owner can delete an invited member or update invited member's permissions
+### Accessibility
+As we said, members can invite another member to have access to their account so they must specify the level of access for invited member. Access level means what boards the invited member can have access. There are some important rules about accessibilities:
+- Just account's owner can invite new members
+- By default, the account's owner has access to all boards in all projects in all organizations
+- Just account's owner can delete an invited member or update invited member's accessibilities
+- In each accessibility we determine who has access to what board
 
 ## Admin panel
 Admin panel means the private side of application that use by admins to manage the whole data in the app. It uses to manage members or reporting and so on. We have a simple ER diagram to show the relations between entities but consider that we want to implement a NoSQL database so it can be different if you have a relational vision, it's just to get more knowledge about domain. We will explain more about them in the following.
@@ -77,7 +78,7 @@ Role is used to specify admin panel operator's access level. There are some impo
 - Name is required
 - Role can have some Permissions
 
-### Role Permission
+### Permission
 Each permission refer to a feature in admin panel that operator can use it to do something. There are some important rules about permissions:
 - Name, SystemName and GroupName are required. Name is for display, SystemName is for using in the code as access filters and GroupName is just to categorize permissions to display.
 
