@@ -63,7 +63,7 @@ As we said, members can invite another member to have access to their account so
 
 ## Admin panel
 Admin panel is the private side of application that use by admins to manage the whole data in the app. It uses to manage members or reporting and so on. We have a simple ER diagram to show the relations between entities but consider that we want to implement a NoSQL database so it can be different if you have a relational vision, it's just to get more knowledge about domain. We will explain more about them in the following.
-> **Just to known**: regarding to the business, administration entity can be out of complexity so it is better to use anemic model instead of rich model > and it doesn't need DDD.
+> **Just to know**: regarding to the business, administration entity can be out of complexity so it is better to use anemic model instead of rich model  and it doesn't need DDD.
 
 ![Er-1](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Er-1.jpg)
 
