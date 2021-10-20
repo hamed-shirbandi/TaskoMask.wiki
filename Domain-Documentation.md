@@ -23,8 +23,8 @@ Members are those want to use the app to manage their tasks. They must register 
 
 ### Organization
 Organization is top level category to hold the tasks. it can be a company name for example. It helps Members who work in more than one company to manages their tasks separately so for managing tasks, the first thing is creating an organization. There are some important rules about organizations:
-- Name and ownerId are required
-- OwnerId is the identity of member who created the organization
+- Name and OwnerMemberId are required
+- OwnerMemberId is the identity of member who created the organization
 - Each organization can have up to 5 projects
 - Owner can add/delete/update own organizations
 
