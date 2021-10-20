@@ -83,5 +83,14 @@ Role is used to specify admin panel operator's access level. There are some impo
 Each permission refer to a feature in admin panel that operator can use it to do something. There are some important rules about permissions:
 - Name, SystemName and GroupName are required. Name is for display, SystemName is for using in the code as access filters and GroupName is just to categorize permissions to display.
 
+### Public Rules
+This document is just for developers how want to know more about the domain and actually its not a complete and real domain documentation so when you check the code you can see any other rules out of this doc but you always can help us to make everything update.
+There are some public rules that must followed for each entity in the model:
+- Check null or empty for required items
+- check input for string items to be valid. for example first name and last name must just contain alphabet chars.
+- Check input for email and phone number and so on items to be valid
+- Prevent duplicate data. For example prevent to exist organization with same name for a member.
+- ...
+
 ## Attention
 This is an open source project an some times it can have some differences between docs and the source so if you had a problem please tell us in issues or feel free to fix it by a pull request
