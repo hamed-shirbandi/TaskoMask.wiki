@@ -3,10 +3,13 @@ Customer wants an application to let people manage their tasks so people can fre
 I need to first create an organization then create some projects in it, every project must have some boards and every boards can have some cards. I need to define my tasks in that cards and then move the tasks between them. I also need to add any other people to my account as team member and mange their accessibilities to see and perform changes to boards.
 
 # About objects
-By the customer needing, we recognized some entities and their rules as below and we separate them as 2 section: **Website** and **Admin panel**
+By the customer needing, we recognized some entities and their rules as below and we separate them as 2 section:
+ - **Website & User Panel**
+ - **Admin Panel**
 
-## Website
-Website is the public side of application that uses by end users. it is the main part of business. We have a simple ER diagram to show the relations between entities but consider that we want to implement a NoSQL database so it can be different if you have a relational vision, it's just to get more knowledge about domain. We will explain more about them in the following.
+
+## Website & User Panel
+It is the public side of application that uses by end users and contains a website and a user panel for task management. It is the main part of business. We have a simple ER diagram to show the relations between entities but consider that we want to implement a NoSQL database so it can be different if you have a relational vision, it's just to get more knowledge about domain. We will explain more about them in the following.
 
 ![Er-0](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Er-0.jpg)
 
