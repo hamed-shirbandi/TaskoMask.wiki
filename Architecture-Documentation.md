@@ -23,16 +23,14 @@ In application part of our application architecture you see a layer named **Appl
 ### Presentation Layer
 This is UI part of application architecture and contains some web project as explained below:
 
-- **Web**: this is an Asp.net MVC project that contains a public site for TaskoMask and people can see a landing page to know about the site and can make an account by registration then use the features to manage their tasks. Task management panel exists in this layer and it contains all task managing features we prepared for members.
-we developed the site by MVC as a client app just to show programmers how they can develop it but we made Rest api services to all of front-end and mobile developer how like to make own client app.
+- [Web](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Web): This layer implemented by **Blazor** and it contains a website and a user panel for managing user's tasks. This layer uses REST API provided by TaskoMask.Web.Api and make an interactive web client.
+- [Web.Admin](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Web.Admin): This layer implemented by ASP.NET MVC and it contains a panel to manage whole TaskoMask data by administrators.
+- [Web.Api](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Web.Api): This layer implemented by ASP.NET Web API and it contains REST API services for TaskoMask clients.
+- [Web.Common](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Web.Common): This layer is to share items between all presentation layers. like base controllers, authentication services, components and so on
 
-- **Web.Admin**: this is an Asp.net MVC project that contains administration panel just to use by TaskoMask owner. By this panel we can manage all members and all their activities.
+### Tests Layer
+It contains all unit and UI tests for the application. We focus on unit test but try to add some UI tests to be use as a tutorial.
 
-- **Web.Api**: this is an Asp.net Web Api project that contains all our Rest api services. everyone can use it freely to make a custom client app. you can see [our api documentation](https://github.com/hamed-shirbandi/TaskoMask/wiki/Rest-Api-Documentation).
-
-- **Web.Common**: This layer is to share items between all presentation layers. like base controllers, authentication services, components and so on
-
-- **Tests**: This layer is to make unit and ui tests and it has some layers to test application and presentation layer.
 
 ## Pipelines
 ### Command Request Pipeline
