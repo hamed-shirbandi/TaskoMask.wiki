@@ -7,7 +7,7 @@ We follow Onion Architecture so generally we have following layers:
 - Infrastructure (Infrastructure.Data & Infrastructure.CrossCutting)
 - Application (Application & Application.Core)
 - Presentation (Web & Web.Admin & Web.Api & Web.Common)
-- Tests (UnitTests & UITests)
+- Tests (UnitTests.Base & Application.UnitTests)
 
 ### Domain Layer
 In this layer we model our domain by DDD concepts. Mainly it contains Entities, Events and Repository Interfaces. 
