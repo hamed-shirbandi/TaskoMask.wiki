@@ -4,7 +4,7 @@
 
 We follow Onion Architecture so generally we have following layers:
 - [Domain](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Libraries/3-Domain) (Domain & Domain.Core & Domain.Share)
-- [Infrastructure](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Libraries/1-Infrastructure) (Infrastructure.Data & Infrastructure.CrossCutting)
+- [Infrastructure](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Libraries/1-Infrastructure) (Infrastructure.Data & Infrastructure.CrossCutting & Infrastructure.Share)
 - [Application](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Libraries/2-Application) (Application & Application.Core & Application.Share)
 - [Presentation](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Presentation) (Website & AdminPanel & UserPanel & API & Framework.Web & Framework.Share)
 - [Tests](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Tests) (UnitTests.Base & Application.UnitTests)
@@ -12,10 +12,11 @@ We follow Onion Architecture so generally we have following layers:
 ### Domain Layer
 In this layer we model our domain by DDD concepts. Mainly it contains Entities, Events and Repository Interfaces. 
 In domain part of application architecture you see a layer named **Domain.Core**. This layer acts as seed work and we put all seed work items in it for example base models, Extensions and so on. But it just contains items that domain need them so any other items must placed in another layer by their usage.
-There is another class library named **Domain.Share**. Actually it is a part of Domain.Core but it can be shared to different target frameworks. Especially in this application it is used by Blazor project for implementing user panel. 
+There is another class library named **Domain.Share**. Actually it is a part of Domain.Core but it can be shared to different target frameworks. Especially in this application it is used by Blazor project for implementing user panel. We use Share Layers because we don't want to add extra dependencies in some target projects.
 
 ### Infrastructure Layer
 Infrastructure part of application architecture divided into 2 layers just to keep things clean and relevant so we define **Infrastructure.Data** to hold all items about data configuration like database context, event store, repositories and we use **Infrastructure.CrossCutting** to implement any other cross cutting concern like bus, ioc, mapper and so on.
+There is **Infrastructure.Share** too that works like Domain.Share.
 
 ### Application Layer
 In this layer we mainly implement application services and CQRS and handle any other things about use caces.
