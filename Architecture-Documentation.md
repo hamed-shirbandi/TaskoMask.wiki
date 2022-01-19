@@ -10,7 +10,7 @@ We follow Onion Architecture so generally we have following layers:
 - [Tests](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Tests) (UnitTests.Base & Application.UnitTests)
 
 ### Domain Layer
-In this layer we model our domain by DDD concepts. Mainly it contains Entities, Events and Repository Interfaces. 
+This layer contains Read Model for the Read Side of application and Write Model implemented by DDD concepts. Mainly it contains Entities, Events and Repository Interfaces. 
 In domain part of application architecture you see a layer named **Domain.Core**. This layer acts as seed work and we put all seed work items in it for example base models, Extensions and so on. But it just contains items that domain need them so any other items must placed in another layer by their usage.
 There is another class library named **Domain.Share**. Actually it is a part of Domain.Core but it can be shared to different target frameworks. Especially in this application it is used by Blazor project for implementing user panel. We use Share Layers because we don't want to add extra dependencies in some target projects.
 
