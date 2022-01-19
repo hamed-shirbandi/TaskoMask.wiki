@@ -1,9 +1,9 @@
 # Project subject
 Customer wants an application to let people manage their tasks so people can freely register an account and define their tasks to manage them by the app. this is the whole of scenario that the customer told us:
-I need to first create an organization then create some projects in it, every project must have some boards and every boards can have some cards. I need to define my tasks in that cards and then move the tasks between them. I also need to add any other people to my account as team owner and mange their accessibilities to see and perform changes to boards. Every member can leave a comment on the tasks and I need to people can see every activity for the tasks like moving between cards and so on.
+I need to first create an organization then create some projects in it, every project must have some boards and every boards can have some cards. I need to define my tasks in that cards and then move the tasks between them. I also need to add any other people to my account as team member to perform changes to the boards. Every member can leave a comment on the tasks and I need to people can see every activity for the tasks like moving between cards and so on.
 
 # Find some knowledge through Event Storming 
-Customer needs a Website to introduce the product and a User Panel for the main purpose of product to let people manage their tasks and needs a Admin Panel to manage whole data.
+Customer needs a Website to introduce the product and a User Panel for the main purpose of product to let people manage their tasks and needs an Admin Panel to manage whole data.
 We have found the following Entities and Behaviors and Rules through Event Storming. You can get more information about the domain by reading the following explanation about it. Also we prepared some ER diagrams to show the relations between entities but consider that it's not the design for Domain Model. It's just to get more knowledge about it.
 
 
