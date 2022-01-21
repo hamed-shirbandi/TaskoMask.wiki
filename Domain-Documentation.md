@@ -18,14 +18,13 @@ Owners are those want to use the app to manage their tasks. They must register a
 - Email uses as UserName to login.
 - Each owner can add organizations up to 5.
 - Owners can add another owner to their account as a team owner to have access to the boards and manage its tasks.
-- Owner can have team owners up to 10.
 - It doesn't need to have team definition. A team owner just refer to someone who has access to another owner's account but just to manage the tasks.
 - We can ban owners in admin panel so they cant get login.
 
 ### Organization
 Organization is top level category to hold the tasks. it can be a company name for example. It helps Owners who work in more than one company to manages their tasks separately so for managing tasks, the first thing is creating an organization. There are some important rules about organizations:
-- Name and OwnerOwnerId are required.
-- OwnerOwnerId is the identity of owner who created the organization.
+- Name and OwnerId are required.
+- OwnerId is the identity of owner who created the organization.
 - Each organization can have up to 5 projects.
 - Owner can add/delete/update own organizations.
 
@@ -39,6 +38,7 @@ Each organization can have some projects to categorize the tasks as a subcategor
 Each Project can have some boards to categorize the tasks as a subcategory. For example if we work on a web application project we might have 3 boards for it like: Admin Panel, Web Site and UX. There are some important rules about boards:
 - Name and ProjectId are required.
 - Each board can have up to 4 cards.
+- Each board can have up to 10 members.
 - Each board can have up to 10,000 tasks.
 - Just organization owner can add/delete/update boards.
 
