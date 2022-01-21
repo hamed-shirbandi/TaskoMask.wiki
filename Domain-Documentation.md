@@ -39,14 +39,13 @@ Each Project can have some boards to categorize the tasks as a subcategory. For 
 - Name and ProjectId are required.
 - Each board can have up to 4 cards.
 - Each board can have up to 10 members.
-- Each board can have up to 10,000 tasks.
+- Each board can have up to 1000 tasks.
 - Just organization owner can add/delete/update boards.
 
 ### Card
 Each board can have some cards to categorize the tasks as a subcategory. For example in admin panel board we can have 3 cards like: to do, doing, done. There are some important rules about cards:
 - Name, Description, BoardId and Type are required.
 - Valid values for Type are ToDo, Doing, Done.
-- Each card can have up to 2000 tasks.
 - Just organization owner can add/delete/update cards.
 
 ### Task
