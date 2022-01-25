@@ -1,3 +1,7 @@
+# What is this documentation?
+
+This documentation is related to Domain Model for TaskoMask. Here we talk about the problem space and customer requirement to get more information about the domain. Actually it is just to help better understanding for the domain model and how it is implemented in solution space. You can review its implementation and read about the features supported about DDD [HERE](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Libraries/3-Domain/Domain).
+
 # Project subject
 Customer wants an application to let people manage their tasks so people can freely register an account and define their tasks to manage them by the app. this is the whole of scenario that the customer told us:
 I need to first create an organization then create some projects in it, every project must have some boards and every boards can have some cards. I need to define my tasks in that cards and then move the tasks between them. I also need to add any other people to my account as team member to perform changes to the boards. Every member can leave a comment on the tasks and I need to people can see every activity for the tasks like moving between cards and so on.
