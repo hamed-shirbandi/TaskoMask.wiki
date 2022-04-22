@@ -6,8 +6,8 @@ We follow Onion Architecture so generally we have following layers:
 - [Domain](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Libraries/3-Domain) (Domain & Domain.Core & Domain.Share)
 - [Infrastructure](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Libraries/1-Infrastructure) (Infrastructure.Data & Infrastructure.CrossCutting & Infrastructure.Share)
 - [Application](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Libraries/2-Application) (Application & Application.Core & Application.Share)
-- [Presentation](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Presentation) (Website & AdminPanel & UserPanel & API & Framework.Web & Framework.Share)
-- [Tests](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Tests) (UnitTests.Base & Application.UnitTests)
+- [Presentation](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Presentation) (Website & AdminPanel & UserPanel & UserPanelAPI & Framework.Web & Framework.Share)
+- [Tests](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Tests) (Unit & Integration & Acceptance)
 
 ### Domain Layer
 This layer contains Read Model for the Read Side of application and Write Model implemented by DDD concepts. Mainly it contains Entities, Events and Repository Interfaces. 
@@ -28,12 +28,12 @@ This is Presentation part of application architecture and contains some web proj
 
 - [Website](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Presentation/3-UI/Website): This layer implemented by **ASP.NET Core MVC** and it contains a landing page website for TaskoMask.
 - [AdminPanel](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Presentation/3-UI/AdminPanel): This layer implemented by **ASP.NET Core MVC** and it contains a panel to manage whole TaskoMask data by administrators.
-- [REST API](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Presentation/2-API/UserPanelAPI): This layer implemented by **ASP.NET Core Web API** and it contains REST API services for TaskoMask clients.
+- [UserPanelAPI](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Presentation/2-API/UserPanelAPI): This layer implemented by **ASP.NET Core Web API** and it contains REST API services for TaskoMask UserPanel.
 - [Framework.Web](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Presentation/1-Framework/Framework.Web): This layer is to share items between all presentation layers. like base controllers, authentication services, components and so on
 - [Framework.Share](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Presentation/1-Framework/Framework.Share): This works like Domain.Share.
 
 ### Tests Layer
-It contains all unit tests for the application.
+It contains all Unit & Integration & Acceptance tests for the application.
 
 
 ## Pipelines
