@@ -4,7 +4,7 @@
 
 We follow Onion Architecture so generally we have following layers:
 - [Domain](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Libraries/3-Domain) (Domain & Domain.Core & Domain.Share)
-- [Infrastructure](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Libraries/1-Infrastructure) (Infrastructure.Data & Infrastructure.CrossCutting & Infrastructure.Share)
+- [Infrastructure](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Libraries/1-Infrastructure) (Infrastructure.Infrastructure.CrossCutting & Infrastructure.Data)
 - [Application](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Libraries/2-Application) (Application & Application.Core & Application.Share)
 - [Presentation](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Presentation) (Website & AdminPanel & UserPanel & UserPanelAPI & Framework.Web & Framework.Share)
 - [Tests](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Tests) (Unit & Integration & Acceptance)
@@ -16,7 +16,6 @@ There is another class library named **Domain.Share**. Actually it is a part of 
 
 ### Infrastructure Layer
 Infrastructure part of application architecture divided into 2 layers just to keep things clean and relevant so we define **Infrastructure.Data** to hold all items about data configuration like database context, event store, repositories and we use **Infrastructure.CrossCutting** to implement any other cross cutting concern like bus, ioc, mapper and so on.
-There is **Infrastructure.Share** too that works like Domain.Share.
 
 ### Application Layer
 In this layer we mainly implement application services and CQRS and handle any other things about use caces.
