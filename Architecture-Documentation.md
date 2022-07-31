@@ -10,7 +10,7 @@ We follow Onion Architecture, so generally we have the following layers:
 - [Tests](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Tests) (Unit & Integration & Acceptance)
 
 ### Domain
-This layer contains Domain.DomainModel (by DDD concepts) and Domain.DataModel. Mainly it contains Entities, Events and Repository Interfaces. 
+This layer contains **Domain.DomainModel** (by DDD concepts) and **Domain.DataModel**. Mainly it contains Entities, Events and Repository Interfaces. 
 In domain part of application architecture, you see a layer named **Domain.Core**. This layer acts as seed work, and we put all seed work items in it, for example base models, Extensions and so on. But it just contains items that domain need them, so any other items must place in another layer by their usage.
 There is another class library named **Domain.Share**. Actually, it is a part of Domain.Core, but it can be shared to different target frameworks. Especially in this application, it is used by Blazor project for implementing user panel. We use Share Layers because we don't want to add extra dependencies in some target projects.
 
@@ -19,9 +19,11 @@ Infrastructure part of application architecture divided into 2 layers just to ke
 Infrastructure.Data contains 4 layers :
 - **Infrastructure.Data.Core** : It holds some common classes and configs for data.
 - **Infrastructure.Data.Read** : It holds the configs and implementation for Read Side Database.
-- **Infrastructure.Data.Read** : It holds the configs and implementation for Write Side Database.
+- **Infrastructure.Data.Write** : It holds the configs and implementation for Write Side Database.
 - **Infrastructure.Data.Generator** : This layer exists to generate some sample data to be used in integration tests or admin panel demo.
-  Also we use **Infrastructure.CrossCutting** to implement any other cross-cutting concern like bus, ioc, mapper and so on.
+
+
+Also we use **Infrastructure.CrossCutting** to implement any other cross-cutting concern like bus, ioc, mapper and so on.
 
 ### Application
 In this layer we mainly implement application services and CQRS and handle any other things about use cases.
