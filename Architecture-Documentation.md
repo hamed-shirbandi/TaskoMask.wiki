@@ -34,6 +34,7 @@ There is **Application.Share** that works like Domain.Share.
 This is Presentation part of application architecture and contains some web project and framework class library as explained below:
 
 - [Website](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Presentation/3-UI/Website): This layer implemented by **ASP.NET Core MVC** and it contains a landing page website for TaskoMask.
+- [UserPanel](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Presentation/3-UI/UserPanel): This layer implemented by **Blazor WebAssembly** and it contains a dashboard panel to be used by end users for managing their tasks.
 - [AdminPanel](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Presentation/3-UI/AdminPanel): This layer implemented by **ASP.NET Core MVC** and it contains a panel to manage whole TaskoMask data by administrators.
 - [UserPanelAPI](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Presentation/2-API/UserPanelAPI): This layer implemented by **ASP.NET Core Web API** and it contains REST API services for TaskoMask UserPanel.
 - [Framework.Web](https://github.com/hamed-shirbandi/TaskoMask/tree/master/Src/Presentation/1-Framework/Framework.Web): This layer is to share items between all presentation layers. Like base controllers, authentication services, components and so on
