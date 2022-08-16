@@ -1,6 +1,6 @@
 
 ## TaskoMask Application Architecture
-In the past ([until this last commit](https://github.com/hamed-shirbandi/TaskoMask/tree/af7f7418c7811ecf2db3bb9324bd070e37eb7a82)) we used a Monolithic Architecture and inside it, we used Onion Architecture for development. After a while, we decide to migrate the Architecture from Monolith to Microservices by following [Strangler application pattern](https://microservices.io/refactoring/).
+In the past ([until this last commit](https://github.com/hamed-shirbandi/TaskoMask/tree/af7f7418c7811ecf2db3bb9324bd070e37eb7a82)) we used a **Monolithic** Architecture and inside it, we used Onion Architecture for development. After a while, we decide to migrate the Architecture from Monolith to **Microservices** by following [Strangler application pattern](https://microservices.io/refactoring/).
 According to the Microservices architecture, we extract some services by using aggregate and BC concepts of DDD and develop them separately using Onion Architecture.
 
 ## Microservices Architecture
