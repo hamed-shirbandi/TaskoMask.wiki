@@ -10,7 +10,7 @@ Migrating to microservices is in progress, and we put its documentation here as 
 ## Onion Architecture
 ![onionarchitecture](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/onionarchitecture.png)
 
-We follow Onion Architecture, so generally we have the following layers:
+For developing each service we use Onion Architecture, so generally we have the following layers in each servcice:
 - [Domain](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/2-Services/Monolith/Libraries/Domain) (Domain.DomainModel & Domain.DataModel)
 - [Infrastructure](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/2-Services/Monolith/Libraries/Infrastructure) (Infrastructure.CrossCutting & Infrastructure.Data)
 - [Application](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/2-Services/Monolith/Libraries/Application) (Application & Application.Core)
