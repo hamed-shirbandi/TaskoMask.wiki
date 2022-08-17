@@ -1,13 +1,13 @@
 # What is this documentation?
 
-This documentation is related to Domain Model for TaskoMask. Here we talk about the problem space and customer requirement to get more information about the domain. Actually, it is just to help better understanding for the domain model and how it is implemented in solution space.
+This documentation is related to Domain Model for TaskoMask. Here we talk about the problem space and stakeholder requirement to get more information about the domain. Actually, it is just to help better understanding for the domain model and how it is implemented in solution space.
 
 # Project subject
-Customer wants an application to let people manage their tasks, so people can freely register an account and define their tasks to manage them by the app. This is the whole of the scenario that the customer told us:
+Stakeholder wants an application to let people manage their tasks, so people can freely register an account and define their tasks to manage them by the app. This is the whole of the scenario that the stakeholder told us:
 I need to first create an organization then create some projects in it, every project must have some boards and every board can have some cards. I need to define my tasks in that cards and then move the tasks between them. It's need to leave comments on the tasks and I need to see every activity for the tasks like moving between cards and so on.
 
 # Find some knowledge through Event Storming 
-Customer needs a Website to introduce the product and a User Panel for the main purpose of the product to let people manage their tasks and needs an Admin Panel to manage whole data.
+Stakeholder needs a Website to introduce the product and a User Panel for the main purpose of the product to let people manage their tasks and needs an Admin Panel to manage whole data.
 We have found the following Entities and Behaviors and Rules through Event Storming. You can get more information about the domain by reading the following explanation about it. Also, we prepared some ER diagrams to show the relations between entities, but consider that it's not the design for Domain Model. It's just to get more knowledge about it.
 
 
