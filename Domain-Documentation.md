@@ -63,7 +63,7 @@ Each task can have some activities created by the system through the task events
 - name is required.
 
 
-![Er-1](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Er-1.jpg)
+![Er-1](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/ER/Er-1.jpg)
 
 ### Operator
 Operators are admin panel users. They can manage all data about the app in admin panel. There are some important rules about operators:
