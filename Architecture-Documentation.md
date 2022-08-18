@@ -1,5 +1,5 @@
 
-![development architecture](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/development-architecture-0.png)
+![development architecture](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/development-architecture.jpg)
 
 In the past ([until this last commit](https://github.com/hamed-shirbandi/TaskoMask/tree/af7f7418c7811ecf2db3bb9324bd070e37eb7a82)) we used a **Monolithic** Architecture and inside it, we used Onion Architecture for development. After a while, we decide to migrate the Architecture from Monolith to **Microservices** by following [Strangler application pattern](https://microservices.io/refactoring/).
 According to the Microservices architecture, we extract some services by using aggregate and BC concepts of DDD and develop them separately using Onion Architecture.
@@ -9,7 +9,7 @@ Migrating to microservices is in progress, and we put its documentation here as 
 
 
 ## Onion Architecture
-![onionarchitecture](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/onionarchitecture.png)
+![onionarchitecture](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/onionarchitecture.png)
 
 For developing each service we use Onion Architecture, so generally we have the following layers in each service:
 - [Domain](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/2-Services/Monolith/Libraries/Domain) (Domain.DomainModel & Domain.DataModel)
