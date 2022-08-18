@@ -13,7 +13,7 @@ We have found the following Entities and Behaviors and Rules through Event Storm
 
 ## Entities
 
-![Er-0](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Er-0-v3.jpeg)
+![Er-0](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/ER/Er-0-v3.jpeg)
 
 ### Owner
 Owners are those want to use the app to manage their tasks. They must register at the first, then can login and use the features. There are some important rules about owners:
