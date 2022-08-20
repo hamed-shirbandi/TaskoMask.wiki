@@ -2,20 +2,27 @@
 
 This documentation is related to Domain Model for TaskoMask. Here we talk about the problem space and stakeholder requirement to get more information about the domain. Actually, it is just to help better understanding for the domain model and how it is implemented in solution space.
 
-# Project subject
+# Requirements
 Stakeholder wants an application to let people manage their tasks, so people can freely register an account and define their tasks to manage them by the app. This is the whole of the scenario that the stakeholder told us:
 
 > I need to first create an organization then create some projects in it, every project must have some boards and every board can have some cards. I need to define my tasks in that cards and then move the tasks between them. It's need to leave comments on the tasks and I need to see every activity for the tasks like moving between cards and so on.
 
 > Also, Stakeholder needs a Website to introduce the product and an Admin Panel to manage the whole data.
 
+
 # Strategic Design
-We will add some diagrams related to Strategic Design soon.
+
+![strategic-design-diagram](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/strategic-design-diagram.jpg)
+
+
+# Tactical Design
+
+![tactical-design-diagram](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/tactical-design-diagram.jpg)
 
 ## ER Diagrams to better undressing the business for non DDD developers 
 > Considering that the DDD learners usually come from data driven paradigm, here we have tried to help them understand business better by presenting some ER diagrams. But, in a real world for knowledge extraction there are some methods we can use like **Event storming**, **Domain storytelling** and **User story mapping**
 
-![Er-0](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/ER/Er-0-v3.jpeg)
+![Er-workspace](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/Er-workspace.jpeg)
 
 ### Owner
 Owners are those want to use the app to manage their tasks. They must register at the first, then can login and use the features. There are some important rules about owners:
@@ -65,7 +72,7 @@ Each task can have some activities created by the system through the task events
 - name is required.
 
 
-![Er-1](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/ER/Er-1.jpg)
+![Er-membership](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/Er-membership.jpeg)
 
 
 ### Operator
