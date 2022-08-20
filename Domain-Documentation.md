@@ -10,7 +10,7 @@ I need to first create an organization then create some projects in it, every pr
 Stakeholder needs a Website to introduce the product and a User Panel for the main purpose of the product to let people manage their tasks and needs an Admin Panel to manage whole data. We have found the following Entities and Behaviors and Rules through meetings.
 > Considering that the DDD learners usually come from data driven paradigm, here we have tried to help them understand business better by presenting some ER diagrams. But, in a real world for knowledge extraction there are some methods we can use like **Event storming**, **Domain storytelling** and **User story mapping**
 
-## Entities
+## ER Diagrams to better undressing the business for non DDD developers 
 
 ![Er-0](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/ER/Er-0-v3.jpeg)
 
