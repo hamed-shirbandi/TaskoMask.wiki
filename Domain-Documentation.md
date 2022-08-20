@@ -4,13 +4,16 @@ This documentation is related to Domain Model for TaskoMask. Here we talk about 
 
 # Project subject
 Stakeholder wants an application to let people manage their tasks, so people can freely register an account and define their tasks to manage them by the app. This is the whole of the scenario that the stakeholder told us:
-I need to first create an organization then create some projects in it, every project must have some boards and every board can have some cards. I need to define my tasks in that cards and then move the tasks between them. It's need to leave comments on the tasks and I need to see every activity for the tasks like moving between cards and so on.
 
-# Analysis of stakeholder requirements
-Stakeholder needs a Website to introduce the product and a User Panel for the main purpose of the product to let people manage their tasks and needs an Admin Panel to manage whole data. We have found the following Entities and Behaviors and Rules through meetings.
-> Considering that the DDD learners usually come from data driven paradigm, here we have tried to help them understand business better by presenting some ER diagrams. But, in a real world for knowledge extraction there are some methods we can use like **Event storming**, **Domain storytelling** and **User story mapping**
+> I need to first create an organization then create some projects in it, every project must have some boards and every board can have some cards. I need to define my tasks in that cards and then move the tasks between them. It's need to leave comments on the tasks and I need to see every activity for the tasks like moving between cards and so on.
+
+> Also, Stakeholder needs a Website to introduce the product and an Admin Panel to manage the whole data.
+
+# Strategic Design
+We will add some diagrams related to Strategic Design soon.
 
 ## ER Diagrams to better undressing the business for non DDD developers 
+> Considering that the DDD learners usually come from data driven paradigm, here we have tried to help them understand business better by presenting some ER diagrams. But, in a real world for knowledge extraction there are some methods we can use like **Event storming**, **Domain storytelling** and **User story mapping**
 
 ![Er-0](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/ER/Er-0-v3.jpeg)
 
@@ -63,6 +66,7 @@ Each task can have some activities created by the system through the task events
 
 
 ![Er-1](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/ER/Er-1.jpg)
+
 
 ### Operator
 Operators are admin panel users. They can manage all data about the app in admin panel. There are some important rules about operators:
