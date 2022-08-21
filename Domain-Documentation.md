@@ -24,7 +24,7 @@ In the above diagram, we specified 3 subdomains:
 In the strategic design phase, we focus on the subdomains and their relations and characteristic. We think about the best design for each subdomain through a Bounded Context and define Ubiquitous language for them, then draw Context Mapping etc. But we never think about the details inside the Bounded Contexts.
 In Tactical phase of design, we draw the details inside each BC. There are some tactical patterns we use for it like: Aggregate, Entity, Value Object, Domain Services, etc.
 
-![strategic-design-diagram](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/strategic-design-diagram.jpg)
+![tactical-design-diagram](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/tactical-design-diagram.jpg)
 
 ## Architecture per BC
 According to our strategic design, the development requirements for each BC can be different, We must decide what architecture we want to use for each BC. In our case, Workspace BC is the Core domain, and we chose CQRS to separate Read and Write models and then follow DDD rich domain modeling for write side. But for other subdomains, we just use a CRUD base architecture because of their importance level in our business.
