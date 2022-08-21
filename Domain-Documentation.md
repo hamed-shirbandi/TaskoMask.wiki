@@ -11,6 +11,7 @@ Stakeholder wants an application to let people manage their tasks, so people can
 
 
 # Strategic Design
+In this phase of design, we extract some subdomains through knowledge crunching methods. Each subdomain has its own characteristic and communicate with others through a contact point. In our case, we design a domain as simple as enough to be easy to develop and maintain as an open-source project but for yours can be more complex and needs more research on strategic design phase. Also, you can ask your questions about your domain by creating an issue.
 
 ![strategic-design-diagram](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/strategic-design-diagram.jpg)
 
