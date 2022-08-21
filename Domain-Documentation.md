@@ -15,6 +15,10 @@ In this phase of design, we extract some subdomains through knowledge crunching 
 
 ![strategic-design-diagram](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/strategic-design-diagram.jpg)
 
+in the above diagram, we specified 3 subdomains:
+- **Workspace**: This is the most important part of the domain. We must put the best of our design and effort for it. The best programmer in our team must work on it.
+- **Membership**: This part of the domain is important for system working fine, But it is not very critical. We may assign it to less experienced programmers in the team or even can outsource it.
+- **Authorization**: This is a generic functionality that can be used in any other domains. So we can even use an already existed tool for it.
 
 # Tactical Design
 
