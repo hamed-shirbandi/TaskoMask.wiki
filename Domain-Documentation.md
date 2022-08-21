@@ -15,7 +15,7 @@ In this phase of design, we extract some subdomains through knowledge crunching 
 
 ![strategic-design-diagram](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/strategic-design-diagram.jpg)
 
-in the above diagram, we specified 3 subdomains:
+In the above diagram, we specified 3 subdomains:
 - **Workspace**: This is the most important part of the domain. We must put the best of our design and effort for it. The best programmer in our team must work on it.
 - **Membership**: This part of the domain is important for system working fine, But it is not very critical. We may assign it to less experienced programmers in the team or even can outsource it.
 - **Authorization**: This is a generic functionality that can be used in any other domains. So we can even use an already existed tool for it.
@@ -29,12 +29,15 @@ In Tactical phase of design, we draw the details inside each BC. There are some 
 ## Architecture per BC
 According to our strategic design, the development requirements for each BC can be different, We must decide what architecture we want to use for each BC. In our case, Workspace BC is the Core domain, and we chose CQRS to separate Read and Write models and then follow DDD rich domain modeling for write side. But for other subdomains, we just use a CRUD base architecture because of their importance level in our business.
 
-![tactical-design-diagram](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/tactical-design-diagram.jpg)
+![bc-architecture-diagram](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/bc-architecture-diagram.jpg)
+
+***
 
 ## ER Diagrams to better undressing the business for non DDD developers 
 > Considering that the DDD learners usually come from data driven paradigm, here we have tried to help them understand business better by presenting some ER diagrams. But, in a real world for knowledge extraction there are some methods we can use like **Event storming**, **Domain storytelling** and **User story mapping**
 
-![Er-workspace](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/Er-workspace.jpeg)
+### Workspace ER diagram
+<img alt="Er-workspace" src="https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/Er-workspace.jpeg" height="700">
 
 ### Owner
 Owners are those want to use the app to manage their tasks. They must register at the first, then can login and use the features. There are some important rules about owners:
@@ -83,9 +86,9 @@ Each task can have some comments. There are some important rules about Comment:
 Each task can have some activities created by the system through the task events. For example, creating the task is an activity and move it to another card is a new activity. There are some important rules about the Activity:
 - name is required.
 
+### Membership ER diagram
 
-![Er-membership](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/Er-membership.jpeg)
-
+<img alt="Er-membership" src="https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/Er-membership.jpg" height="500">
 
 ### Operator
 Operators are admin panel users. They can manage all data about the app in admin panel. There are some important rules about operators:
