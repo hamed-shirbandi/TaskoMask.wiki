@@ -60,4 +60,4 @@ It contains all Unit & Integration for the service.
 ![query pipeline](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/query-req-pipeline.jpg)
 
 ## Attention
-This is an open source project, and sometimes it can have some differences between docs and the source, so if you had a problem please tell us in issues or feel free to fix it by a pull request
+It could be some differences between docs and the source, if you had a problem please tell us through the issues or feel free to fix it by a pull request
