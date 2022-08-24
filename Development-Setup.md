@@ -1,5 +1,5 @@
 # How to run with Docker Compose
-You can run the below commands from the /src/6-Docker/ directory and get started with the TaskoMask immediately.
+You can run the below commands from the [/src/6-Docker/](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/6-Docker) directory and get started with the TaskoMask immediately.
 
 `...\TaskoMask\src\6-Docker> docker-compose build`
 
