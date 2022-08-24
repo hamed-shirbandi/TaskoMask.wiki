@@ -116,4 +116,4 @@ There are some public rules that must followed for each entity in the model:
 - ...
 
 ## Attention
-This is an open source project, and sometimes it can have some differences between docs and the source, so if you had a problem please tell us in issues or feel free to fix it by a pull request
+It could be some differences between docs and the source, if you had a problem please tell us through the issues or feel free to fix it by a pull request
