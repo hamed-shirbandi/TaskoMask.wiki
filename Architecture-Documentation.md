@@ -58,6 +58,3 @@ It contains all Unit & Integration for the service.
 
 ## Query Request Pipeline
 ![query pipeline](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/query-req-pipeline.jpg)
-
-## Attention
-It could be some differences between docs and the source, if you had a problem please tell us through the issues or feel free to fix it by a pull request
