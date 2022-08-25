@@ -1,11 +1,21 @@
 # How to run with Docker Compose
-You can run the below commands from the [/src/6-Docker/](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/6-Docker) directory and get started with the TaskoMask immediately.
+Here, we have 3 options to make the environment ready and run TaskoMask components through a docker-compose file:
 
-`...\src\6-Docker> docker-compose build`
+
+## 1- Run the environment Independently:
+If you want to run or debug some components you need to first make the environment ready because they have some dependencies like MongoDB, Redis, etc. Just run the below commands from the [/src/6-Docker/](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/6-Docker) directory through CLI and then the environment is ready:
+
+`...\src\6-Docker> docker-compose -f Infrastucture.yml up -d   ` 
+
+
+## 2- Run all services and clients without debugging:
+If you want to run all the components and their dependencies without needing to debug them, you can run the below commands from the [/src/6-Docker/](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/6-Docker) directory through CLI:
+
+`...\src\6-Docker> docker-compose build `
 
 `...\src\6-Docker> docker-compose up -d`
 
-You should be able to browse different components of the application by using the below URLs :
+Then you should be able to browse different components of the application by using the below URLs :
 
 **API**:  http://localhost:5014
 
@@ -14,6 +24,10 @@ You should be able to browse different components of the application by using th
 **User Panel**:  http://localhost:5010
 
 **Admin Panel**:  http://localhost:5012
+
+
+## 3- Run all services and clients with debugging through Visual Studio:
+If you need to run and debug all the components in Visual Studio, then you can modify the [launchSettings](https://github.com/hamed-shirbandi/TaskoMask/blob/master/src/6-Docker/launchSettings.json) and set the desired services to StartDebugging in default profile named Docker Compose or add new custom profile. Then select docker-compose in the debug items and click on DockerCompose (profile name) 
 
 
 ***
