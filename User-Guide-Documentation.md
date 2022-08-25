@@ -13,6 +13,3 @@
 ## Admin Panel [`Try it online`](http://admin.taskomask.ir)
 
 ![taskomask-admin-panel-01.jpg](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Shots/taskomask-admin-panel-01.jpg)
-
-## Attention
-It could be some differences between docs and the source, if you had a problem please tell us through the issues or feel free to fix it by a pull request
