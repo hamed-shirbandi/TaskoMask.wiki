@@ -27,8 +27,9 @@ Then you should be able to browse different components of the application by usi
 
 
 ## 3- Run components with debugging through Visual Studio:
-If you need to run and debug all the components in Visual Studio, then you can modify the [launchSettings](https://github.com/hamed-shirbandi/TaskoMask/blob/master/src/6-Docker/launchSettings.json) and set the desired services to StartDebugging in default profile named Docker Compose or add new custom profile. Then select docker-compose in the debug items and click on DockerCompose (profile name) 
+If you need to run and debug all the components in Visual Studio, then you can modify the [launchSettings](https://github.com/hamed-shirbandi/TaskoMask/blob/master/src/6-Docker/launchSettings.json) and set the desired services to StartDebugging in default profile named Docker Compose or add new custom profile. Then select docker-compose in the debug items and click on DockerCompose (profile name)
 
+Read [related articles](https://docs.microsoft.com/en-us/visualstudio/containers/launch-profiles?view=vs-2022) on Microsoft.
 
 ***
 
