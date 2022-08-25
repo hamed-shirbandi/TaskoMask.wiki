@@ -114,6 +114,3 @@ There are some public rules that must followed for each entity in the model:
 - Prevent duplicate data. For example, prevent to exist an organization with same name for an owner.
 - Some logical rules that must be done by any clean coder. For example, prevent to add data for an owner by another authorized owner.
 - ...
-
-## Attention
-It could be some differences between docs and the source, if you had a problem please tell us through the issues or feel free to fix it by a pull request
