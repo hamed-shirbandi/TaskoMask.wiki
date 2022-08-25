@@ -8,7 +8,7 @@ If you want to run or debug some components you need to first make the environme
 `...\src\6-Docker> docker-compose -f Infrastucture.yml up -d   ` 
 
 
-## 2- Run all services and clients without debugging:
+## 2- Run components without debugging:
 If you want to run all the components and their dependencies without needing to debug them, you can run the below commands from the [/src/6-Docker/](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/6-Docker) directory through CLI:
 
 `...\src\6-Docker> docker-compose build `
@@ -26,7 +26,7 @@ Then you should be able to browse different components of the application by usi
 **Admin Panel**:  http://localhost:5012
 
 
-## 3- Run all services and clients with debugging through Visual Studio:
+## 3- Run components with debugging through Visual Studio:
 If you need to run and debug all the components in Visual Studio, then you can modify the [launchSettings](https://github.com/hamed-shirbandi/TaskoMask/blob/master/src/6-Docker/launchSettings.json) and set the desired services to StartDebugging in default profile named Docker Compose or add new custom profile. Then select docker-compose in the debug items and click on DockerCompose (profile name) 
 
 
