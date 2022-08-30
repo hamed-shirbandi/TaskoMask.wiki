@@ -17,15 +17,15 @@ If you want to run all the components and their dependencies without needing to 
 
 Then you should be able to browse different components of the application by using the below URLs :
 
-**API**:  http://localhost:5014
+> **API**:  http://localhost:5014
 
-**Website**:  http://localhost:5008
+> **Website**:  http://localhost:5008
 
-**User Panel**:  http://localhost:5010
+> **User Panel**:  http://localhost:5010
 
-**Admin Panel**:  http://localhost:5012
+> **Admin Panel**:  http://localhost:5012
 
-**Seq dashboard**:  http://localhost:5341
+> **Seq Dashboard**:  http://localhost:5341
 
 
 
