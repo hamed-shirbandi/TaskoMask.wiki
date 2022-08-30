@@ -25,6 +25,9 @@ Then you should be able to browse different components of the application by usi
 
 **Admin Panel**:  http://localhost:5012
 
+**Seq dashboard**:  http://localhost:5341
+
+
 
 ## 3- Run components with debugging through Visual Studio:
 If you need to run and debug all the components in Visual Studio, then you can modify the [launchSettings](https://github.com/hamed-shirbandi/TaskoMask/blob/master/src/6-Docker/launchSettings.json) and set the desired services to StartDebugging in default profile named Docker Compose or add new custom profile. Then select docker-compose in the debug items and click on DockerCompose (profile name)
