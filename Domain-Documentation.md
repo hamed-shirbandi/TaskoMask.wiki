@@ -20,6 +20,8 @@ In the above diagram, we specified 3 subdomains:
 - **Membership**: This part of the domain is important for system working fine, But it is not very critical. We may assign it to less experienced programmers in the team or even can outsource it.
 - **Authorization**: This is a generic functionality that can be used in any other domains. So we can even use an already existed tool for it.
 
+> 🔴**Attention**: As the things were going to be out of control when refactoring to microservices, we decided to remove Membership BC and all its related parts like Admin Panel Client from the source codes. But, if you like to see how we implemented it, you can browse the source from this [last commit](https://github.com/hamed-shirbandi/TaskoMask/tree/af7f7418c7811ecf2db3bb9324bd070e37eb7a82) before removing it.
+
 # Tactical Design
 In the strategic design phase, we focus on the subdomains and their relations and characteristic. We think about the best design for each subdomain through a Bounded Context and define Ubiquitous language for them, then draw Context Mapping etc. But we never think about the details inside the Bounded Contexts.
 In Tactical phase of design, we draw the details inside each BC. There are some tactical patterns we use for it like: Aggregate, Entity, Value Object, Domain Services, etc.
