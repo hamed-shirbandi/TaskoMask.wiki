@@ -50,8 +50,10 @@ This is the Presentation part of the services and contains a web API project. Th
 ### Tests
 It contains all Unit & Integration for the service.
 
+<!--
 ## Command Request Pipeline
 ![cmd pipeline](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/cmd-req-pipeline.jpg)
 
 ## Query Request Pipeline
 ![query pipeline](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/query-req-pipeline.jpg)
+-->
