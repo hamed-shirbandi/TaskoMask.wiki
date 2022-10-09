@@ -10,7 +10,7 @@ At the first step of refactoring the architecture from Monolithic into Microserv
 > You can browse the code related to the first step from [this commit](https://github.com/hamed-shirbandi/TaskoMask/tree/6f1fec384f1e87d3aba4d1d98f877b5613626c27).
 
 
-![development architecture](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/development-architecture-v1.jpg)
+![development architecture](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/development-architecture-v2.jpg)
 
 ## TaskoMask Deployment Architecture
 After extracting all services and making communication between them and implementing API Gateways, observability, monitoring, etc. the architecture is like following diagram:
