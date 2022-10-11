@@ -14,9 +14,7 @@
 - [Introduction](https://github.com/hamed-shirbandi/TaskoMask/wiki/Architecture-Documentation)
 - [Development Architecture](https://github.com/hamed-shirbandi/TaskoMask/wiki/Architecture-Documentation#taskomask-development-architecture)
 - [Deployment Architecture](https://github.com/hamed-shirbandi/TaskoMask/wiki/Architecture-Documentation#taskomask-deployment-architecture)
-- [Onion Architecture](https://github.com/hamed-shirbandi/TaskoMask/wiki/Architecture-Documentation#developing-services-using-onion-architecture)
-- [Command Request Pipeline](https://github.com/hamed-shirbandi/TaskoMask/wiki/Architecture-Documentation#command-request-pipeline)
-- [Query Request Pipeline](https://github.com/hamed-shirbandi/TaskoMask/wiki/Architecture-Documentation#query-request-pipeline)
+- [Clean Architecture](https://github.com/hamed-shirbandi/TaskoMask/wiki/Architecture-Documentation#developing-services-using-clean-architecture)
 
 **User Guide Documentation**
 - [Website](https://github.com/hamed-shirbandi/TaskoMask/wiki/User-Guide-Documentation#website-try-it-online)
