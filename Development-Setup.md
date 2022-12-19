@@ -17,16 +17,15 @@ If you want to run all the components and their dependencies without needing to 
 
 Then you should be able to browse different components of the application by using the below URLs :
 
-> **API**:  http://localhost:5014
+> **Website**:  https://localhost:5009
 
-> **Website**:  http://localhost:5008
+> **Identity Provider**:  https://localhost:5017
 
-> **User Panel**:  http://localhost:5010
+> **User Panel**:  https://localhost:5011
 
-> **Admin Panel**:  http://localhost:5012
+> **API Gateway**:  https://localhost:5001
 
-> **Seq Dashboard**:  http://localhost:5341
-
+> **Seq Dashboard**:  https://localhost:5341
 
 
 ## 3- Run components with debugging through Visual Studio:
