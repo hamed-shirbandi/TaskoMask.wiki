@@ -17,5 +17,5 @@
 - [Clean Architecture](https://github.com/hamed-shirbandi/TaskoMask/wiki/Architecture-Documentation#developing-services-using-clean-architecture)
 
 **User Guide Documentation**
-- [Website](https://github.com/hamed-shirbandi/TaskoMask/wiki/User-Guide-Documentation#website-try-it-online)
-- [User Panel](https://github.com/hamed-shirbandi/TaskoMask/wiki/User-Guide-Documentation#user-panel-try-it-online)
+- [Website](https://github.com/hamed-shirbandi/TaskoMask/wiki/User-Guide-Documentation)
+- [User Panel](https://github.com/hamed-shirbandi/TaskoMask/wiki/User-Guide-Documentation)
