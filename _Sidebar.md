@@ -19,6 +19,3 @@
 **User Guide Documentation**
 - [Website](https://github.com/hamed-shirbandi/TaskoMask/wiki/User-Guide-Documentation#website-try-it-online)
 - [User Panel](https://github.com/hamed-shirbandi/TaskoMask/wiki/User-Guide-Documentation#user-panel-try-it-online)
-
-**Rest API Documentation**
-- [Live Documentation with Swagger](https://github.com/hamed-shirbandi/TaskoMask/wiki/Rest-Api-Documentation)
