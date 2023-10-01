@@ -1,3 +1,3 @@
- ### 🔴Attention: 
-It could be some differences between docs and the source, it would be appreciated if you tell us the differences through issues.
+ ### 🔴 Attention: 
+If you come across any discrepancies between the documentation and the source code, we would greatly appreciate it if you could kindly inform us by creating an issue. Your feedback helps us maintain accuracy and ensures a better user experience.
 
