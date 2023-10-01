@@ -1,15 +1,12 @@
-## Welcome to the TaskoMask User Guide Documentation!
-> Here are some shots from taskomask clients. you can try them online.
+TaskoMask offers an online website where you can explore the implemented features in a production-like environment. Please note that the deployed version may not always be synchronized with the latest source code, which could result in some differences.
 
-## Website [`Try it online`](http://taskomask.ir)
+Our current objective is not to use TaskoMask in a production setting, although that might be a consideration for the future. For now, our aim is to provide you with the opportunity to interact with the project's user interface and get a feel for how it functions.
+
+Feel free to experiment with hypothetical tasks on our online platform: http://taskomask.ir
+
+# Project Screenshots
+Additionally, we have included some screenshots from the TaskoMask web application below.
 
 ![website-home.png](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Shots/website-home.png)
 
-
-## User Panel [`Try it online`](http://panel.taskomask.ir)
-
 ![userpanel-dashboard.png](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Shots/userpanel-dashboard.png)
-
-## Admin Panel [`Try it online`](http://admin.taskomask.ir)
-
-![taskomask-admin-panel-01.jpg](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Shots/taskomask-admin-panel-01.jpg)
