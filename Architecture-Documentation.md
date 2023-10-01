@@ -1,30 +1,28 @@
 
-In the past ([until this last commit](https://github.com/hamed-shirbandi/TaskoMask/tree/af7f7418c7811ecf2db3bb9324bd070e37eb7a82)) we used a **Monolithic** Architecture and inside it, we used Clean Architecture for development. After a while, when the app was in a stable state, we decide to migrate the Architecture from Monolith to **Microservices** by following [Strangler application pattern](https://microservices.io/refactoring/).
-According to the Microservices architecture, we extract some services by using aggregate and BC concepts of DDD and develop them separately using Clean Architecture.
+Previously, our application was built using a **Monolithic** architecture. After reaching a stable state, we made the strategic decision to transition from Monolith to Microservices architecture, following the Strangler Application pattern.
 
-## TaskoMask Deployment Architecture
-At the first step of refactoring the architecture from Monolithic into Microservices, we prepared the development architecture like below diagram and then considered the monolith as a single service, so we were able to extract each services step by step.
+In alignment with **Microservices** architecture principles, we extracted specific services by applying the concepts of Aggregates and Bounded Contexts from Domain-Driven Design (DDD). These services were then developed independently, adhering to the Clean Architecture.
 
-🔴Attention: We decided to separate each services into Read and Write parts. It helps us to keep the things more clean and maintainable and easy to change. Also, we can decide how to scale a service in production by considering the loads on its Read and Write side.
+> You can explore the code related to the Monolithic version of TaskoMask by visiting [this commit](https://github.com/hamed-shirbandi/TaskoMask/tree/6f1fec384f1e87d3aba4d1d98f877b5613626c27).
 
-> You can browse the code related to the first step from [this commit](https://github.com/hamed-shirbandi/TaskoMask/tree/6f1fec384f1e87d3aba4d1d98f877b5613626c27).
+## Development Architecture
+As the initial step in refactoring our architecture from Monolithic to Microservices, we designed the development architecture as depicted in the diagram below. This approach allowed us to view the monolith as a single service, facilitating the gradual extraction of individual services over time.
 
-
-![deployment architecture](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/deployment-architecture-v2.jpg)
-
-## TaskoMask Development Architecture
-After extracting all services and making communication between them and implementing API Gateways, observability, monitoring, etc. the architecture is like following diagram:
+![Development architecture](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/development-architecture-v1.jpg)
 
 
-![development architecture](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/development-architecture-v1.jpg)
+## Deployment Architecture
+We opted to segregate each service into Read and Write components, a decision made to enhance clarity, maintainability, and flexibility. This separation also empowers us to make informed scaling decisions in a production environment by considering the loads on both the Read and Write sides of a service.
+
+![Deployment architecture](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/deployment-architecture-v2.jpg)
 
 
-## Developing services using Clean Architecture
-As you see in the TaskoMask development architecture diagram, each service is developed over Clean Architecture like following diagram:
+## Clean Architecture
+As illustrated in the TaskoMask development architecture diagram, each service is built upon the Clean Architecture, as depicted in the following diagram
 
 ![Clean-Architecture](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/Clean-Architecture.png)
 
-So generally we have the following layers in each service:
+So, generally we have the following layers in each service:
 - Domain
 - Infrastructure
 - Application
