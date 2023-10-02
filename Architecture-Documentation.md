@@ -17,6 +17,6 @@ We opted to segregate each service into Read and Write components, a decision ma
 ![Deployment architecture](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/deployment-architecture-v2.jpg)
 
 ## Vertical Slice Architecture
-As seen in the Development Architecture diagram, we initially adopted the Clean Architecture for implementing each microservice. However, after extracting all the microservices, we made the decision to refactor to a **Vertical Slice Architecture**. This choice was motivated by the increasing complexity of maintaining the source code, which had become challenging with the multitude of layers, abstractions and merge conflicts.
+As seen in the Development Architecture diagram, we initially adopted the Clean Architecture for implementing each microservice. However, after extracting all the microservices, we made the decision to refactor to a [Vertical Slice Architecture](https://www.jimmybogard.com/vertical-slice-architecture/). This choice was motivated by the increasing complexity of maintaining the source code, which had become challenging with the multitude of layers, abstractions and merge conflicts.
 
 ![Vertical Slice Architecture](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/vertical-slice-architecture.png)
