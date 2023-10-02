@@ -1,21 +1,29 @@
 # How to run with Docker Compose
-Here, we have 3 options to make the environment ready and run TaskoMask components through a docker-compose file:
+Here, we offer three options to prepare the environment and launch TaskoMask components using a Docker Compose file:
 
 
-## 1- Run the environment Independently:
-If you want to run or debug some components you need to first make the environment ready because they have some dependencies like MongoDB, Redis, etc. Just run the below commands from the [/src/6-Docker/](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/6-Docker) directory through CLI and then the environment is ready:
+## 1. Running the Environment Independently:
 
-`...\src\6-Docker> docker-compose -f Infrastucture.yml up -d   ` 
+If you wish to run or debug specific components, you'll need to ensure that the environment is properly configured, as certain components have dependencies such as MongoDB, Redis, and more. Follow these steps to prepare the environment:
 
+Navigate to the [/src/6-Docker/](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/6-Docker) directory using the command line interface (CLI).
 
-## 2- Run components without debugging:
-If you want to run all the components and their dependencies without needing to debug them, you can run the below commands from the [/src/6-Docker/](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/6-Docker) directory through CLI:
+Execute the following commands:
+`...\src\6-Docker> docker-compose -f Infrastucture.yml up -d  `
+
+## 2. Running Components without Debugging:
+
+If you simply want to run all the components and their dependencies without the need for debugging, you can follow these steps:
+
+Navigate to the [/src/6-Docker/](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/6-Docker) directory using the command line interface (CLI).
+
+Execute the following commands:
 
 `...\src\6-Docker> docker-compose build `
 
 `...\src\6-Docker> docker-compose up -d`
 
-Then you should be able to browse different components of the application by using the below URLs :
+Then You can access various components of the application through the following URLs:
 
 > **Website**:  https://localhost:5009
 
@@ -28,13 +36,21 @@ Then you should be able to browse different components of the application by usi
 > **Seq Dashboard**:  https://localhost:5341
 
 
-## 3- Run components with debugging through Visual Studio:
-If you need to run and debug all the components in Visual Studio, then you can modify the [launchSettings](https://github.com/hamed-shirbandi/TaskoMask/blob/master/src/6-Docker/launchSettings.json) and set the desired services to StartDebugging in default profile named Docker Compose or add new custom profile. Then select docker-compose in the debug items and click on DockerCompose (profile name)
+## 3. Running Components with Debugging through Visual Studio:
 
-Read [related articles](https://docs.microsoft.com/en-us/visualstudio/containers/launch-profiles?view=vs-2022) on Microsoft.
+If you need to run and debug all the components within Visual Studio, you can follow these steps:
+
+- Modify the [launchSettings.json](https://github.com/hamed-shirbandi/TaskoMask/blob/master/src/6-Docker/launchSettings.json) file and set the desired services to start debugging in the default profile named "Docker Compose".
+- Select "docker-compose" as the debugging item from Visual Studio Debug items list.
+- Run the Debugger by pressing F5.
+
+For more information, you can refer to [related articles](https://docs.microsoft.com/en-us/visualstudio/containers/launch-profiles?view=vs-2022) on Microsoft's documentation.
+
+This option allows you to run and debug the components directly within Visual Studio for a more integrated development experience.
 
 ***
 
 
 # How to run with Kubernetes
-The instructions will be added as soon as we prepare the configurations for it
+Instructions for running TaskoMask with Kubernetes will be provided as soon as we complete the necessary configurations. We are actively working on this feature to enhance deployment options."
+
