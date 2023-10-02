@@ -107,9 +107,4 @@ Role is used to specify operator's access level. There are some important busine
 Each permission corresponds to a specific feature in the admin panel that operators can use to perform certain actions. There are some important business rules that apply to permissions:
 - Name, SystemName and GroupName are required.
 
-### Public Rules
-This document is just for developers how want to know more about the domain, and actually it's not a complete and real domain documentation so when you check the code you can see some other rules out of this doc, but you always can help us to make everything up to date.
-There are some public rules that must followed for each entity in the model:
-
-> 🔴**Please Note**: As refactoring into microservices was becoming challenging to manage, we made the decision to remove the Membership Bounded Context (BC) and all its related components, including the Admin Panel Client, from the source code. However, if you'd like to see how we implemented it, you can review the source code from this [last commit](https://github.com/hamed-shirbandi/TaskoMask/tree/af7f7418c7811ecf2db3bb9324bd070e37eb7a82) before it was removed.
-- ...
+> 🔴**Please Note**: This document is intended for developers who want to gain a better understanding of the domain. It's important to note that it's not a comprehensive or complete domain documentation. Therefore, when reviewing the code, you may encounter additional rules and details not covered in this document
