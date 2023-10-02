@@ -1,118 +1,115 @@
 # What is this documentation?
 
-This documentation is related to Domain Model for TaskoMask. Here we talk about the problem space and stakeholder requirement to get more information about the domain. Actually, it is just to help better understanding for the domain model and how it is implemented in solution space.
+This documentation is about the Domain Model for TaskoMask. Here we talk about the problem and stakeholder requirements to get more information about the domain. It's here to make understanding the domain model and its implementation in our solution easier.
 
 # Requirements
-Stakeholder wants an application to let people manage their tasks, so people can freely register an account and define their tasks to manage them by the app. This is the whole of the scenario that the stakeholder told us:
+The stakeholder needs an app that allows users to manage their tasks. Users can freely create accounts and define their tasks using the app. Here are some details the stakeholder provided:
 
-> I need to first create an organization then create some projects in it, every project must have some boards and every board can have some cards. I need to define my tasks in that cards and then move the tasks between them. It's need to leave comments on the tasks and I need to see every activity for the tasks like moving between cards and so on.
-
-> Also, Stakeholder needs a Website to introduce the product and an Admin Panel to manage the whole data.
+> I want to start by creating an organization. Then, within that organization, I want to create projects. Each project should have boards, and these boards can contain cards. I'll define my tasks within these cards and move tasks between them. It's also important to be able to leave comments on tasks and track all activities related to tasks, including their movement between cards.
 
 
 # Strategic Design
-In this phase of design, we extract some subdomains through knowledge crunching methods. Each subdomain has its own characteristic and communicate with others through a contact point. In our case, we design a domain as simple as enough to be easy to develop and maintain as an open-source project but for yours can be more complex and needs more research on strategic design phase. Also, you can ask your questions about your domain by creating an issue.
+In this phase of design, we identify subdomains through knowledge crunching methods. Each subdomain has its own characteristic and communicate with others through a contact point. 
+
+It's important to note that in our case, we design a domain to be intentionally simple, ensuring it's easy to develop and maintain as an open-source project
 
 ![strategic-design-diagram](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/strategic-design-diagram.jpg)
 
-In the above diagram, we specified 3 subdomains:
-- **Workspace**: This is the most important part of the domain. We must put the best of our design and effort for it. The best programmer in our team must work on it.
-- **Membership**: This part of the domain is important for system working fine, But it is not very critical. We may assign it to less experienced programmers in the team or even can outsource it.
-- **Authorization**: This is a generic functionality that can be used in any other domains. So we can even use an already existed tool for it.
+In the diagram above, we've identified three subdomains:
+- **Workspace**: This is the most important section. We'll put our best design and effort into it, and our most skilled programmer will handle it.
+- **Membership**: This aspect of the domain is necessary for the system to work correctly, but it's not highly critical. We can assign it to less experienced programmers on the team or even consider outsourcing it.
+- **Authorization**: This is a generic functionality that can be used in various domains. So, we can even utilize an existing tool for it.
 
-> 🔴**Attention**: As the things were going to be out of control when refactoring to microservices, we decided to remove Membership BC and all its related parts like Admin Panel Client from the source codes. But, if you like to see how we implemented it, you can browse the source from this [last commit](https://github.com/hamed-shirbandi/TaskoMask/tree/af7f7418c7811ecf2db3bb9324bd070e37eb7a82) before removing it.
+In the strategic design phase, we focus on the subdomains and their relations and characteristic. We think about the best design for each subdomain through a Bounded Context and define Ubiquitous language for them, then draw Context Mapping etc. But we never think about the details inside the Bounded Contexts (We do that in Tactical Design phase)
+
+> 🔴**Please Note**: As refactoring into microservices was becoming challenging to manage, we made the decision to remove the Membership Bounded Context (BC) and all its related components, including the Admin Panel Client, from the source code. However, if you'd like to see how we implemented it, you can review the source code from this [last commit](https://github.com/hamed-shirbandi/TaskoMask/tree/af7f7418c7811ecf2db3bb9324bd070e37eb7a82) before it was removed.
 
 # Tactical Design
-In the strategic design phase, we focus on the subdomains and their relations and characteristic. We think about the best design for each subdomain through a Bounded Context and define Ubiquitous language for them, then draw Context Mapping etc. But we never think about the details inside the Bounded Contexts.
-In Tactical phase of design, we draw the details inside each BC. There are some tactical patterns we use for it like: Aggregate, Entity, Value Object, Domain Services, etc.
+In the Tactical phase of design, we dive into the details within each Bounded Context. We utilize tactical patterns such as Aggregate, Entity, Value Object, and Domain Services to shape these details.
 
 ![tactical-design-diagram](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/tactical-design-diagram.jpg)
 
 # Architecture per BC
-According to our strategic design, the development requirements for each BC can be different, We must decide what architecture we want to use for each BC. In our case, Workspace BC is the Core domain, and we chose CQRS to separate Read and Write models and then follow DDD rich domain modeling for write side. But for other subdomains, we just use a CRUD base architecture because of their importance level in our business.
+Based on our strategic design, each Bounded Context may have different development requirements, so we need to determine the architecture for each one. In our case, the Workspace Bounded Context is the core domain, and we opted for CQRS to separate Read and Write models. We followed DDD principles for rich domain modeling on the Write side. However, for other subdomains, we simply use a CRUD-based architecture due to their lower importance in our business.
 
 ![bc-architecture-diagram](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/bc-architecture-diagram.jpg)
 
 ***
 
-## ER Diagrams to better undressing the business for non DDD developers 
-> Considering that the DDD learners usually come from data driven paradigm, here we have tried to help them understand business better by presenting some ER diagrams. But, in a real world for knowledge extraction there are some methods we can use like **Event storming**, **Domain storytelling** and **User story mapping**
+## ER Diagrams
+We understand that DDD learners often come from a data-driven background. To assist them in better grasping the business concepts, we've provided some Entity-Relationship (ER) diagrams. However, in practical scenarios for knowledge extraction, methods such as **Event Storming**, **Domain Storytelling**, and User **Story Mapping** are more commonly used.
 
 ### Workspace ER diagram
 <img alt="Er-workspace" src="https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/Er-workspace.jpeg" height="700">
 
 ### Owner
-Owners are those want to use the app to manage their tasks. They must register at the first, then can login and use the features. There are some important rules about owners:
+Owners are individuals who wish to use the app for task management. They need to register initially, and after that, they can log in and access the app's features. There are some important business rules that apply to owners:
 - First name, last name, phone number, password and email are required.
-- Email needs to validate.
-- Email uses as UserName to login.
+- Email must be valid.
+- Email is used as UserName to login.
 - Each owner can add organizations up to 5.
-- We can ban owners in admin panel, so they can't get login.
 
 ### Organization
-Organization is top level category to hold the tasks. It can be a company name, for example. It helps Owners who work in more than one company to manage their tasks separately, so for managing tasks, the first thing is creating an organization. There are some important rules about organizations:
+An organization serves as the highest-level category for task management. It can represent a company's name, for instance. Organizations assist owners who are associated with multiple companies in managing their tasks separately. Therefore, the initial step for task management is creating an organization. There are some important business rules that apply to organizations::
 - Name and OwnerId are required.
 - OwnerId is the identity of owner who created the organization.
 - Each organization can have up to 5 projects.
 - Owner can add/delete/update own organizations.
 
 ### Project
-Each organization can have some projects to categorize the tasks as a subcategory. It helps Owners who are engaged in more than one project in an organization to manages their tasks separately. There are some important rules about projects:
+Within each organization, you can create projects to further categorize tasks into subcategories. This feature benefits owners who are involved in multiple projects within an organization, allowing them to manage their tasks separately. There are some important business rules that apply to projects:
 - Name and OrganizationId are required.
 - Each project can have up to 4 boards.
-- Just organization owner can add/delete/update projects.
+- Owner can add/delete/update projects.
 
 ### Board
-Each project can have some boards to categorize the tasks as a subcategory. For example, if we work on a web application project we might have 3 boards for it like: Admin Panel, Website and UX. There are some important rules about boards:
+Within each project, you can create boards to further categorize tasks into subcategories. For instance, if you're working on a web application project, you might have three boards, such as Admin Panel, Website, and UX. There are some important business rules that apply to boards:
 - Name and ProjectId are required.
 - Each board can have up to 4 cards.
 - Each board can have up to 1000 tasks.
-- Just organization owner can add/delete/update boards.
+- Owner can add/delete/update boards.
 
 ### Card
-Each board can have some cards to categorize the tasks as a subcategory. For example, in admin panel board we can have 3 cards like: to do, doing, done. There are some important rules about cards:
+Within each board, you can create boards to further categorize tasks into subcategories. For example, in admin panel board we can have 3 cards like: to do, doing, done. There are some important business rules that apply to cards:
 - Name, Description, BoardId and Type are required.
 - Valid values for Type are ToDo, Doing, Done.
 - Just organization owner can add/delete/update cards.
 
 ### Task
-Each card can have some tasks, and owners who have access to the boards can add a new task to a card or move a task between cards. For example, if we finished a task, we can move it from doing card to Done card. We need to have all changes history about task's current state and owner who made the changes on it. There are some important rules about tasks:
+Within each card, you can create tasks and move them to other cards. There are some important business rules that apply to tasks:
 - Name, Description, CardId are required.
-- Just organization owner can delete tasks.
+- Owner can add/delete/update tasks.
 
 ### Comment
-Each task can have some comments. There are some important rules about Comment:
+Within each task, you can add comments. There are some important business rules that apply to Comment:
 - content is required.
 
 ### Activity
-Each task can have some activities created by the system through the task events. For example, creating the task is an activity and move it to another card is a new activity. There are some important rules about the Activity:
-- name is required.
+Every task can generate system activities through task-related events. For instance, creating a task is considered an activity, and moving it to different cards triggers a new activity. There are some important business rules that apply to the Activity:
+- Description is required.
 
 ### Membership ER diagram
 
 <img alt="Er-membership" src="https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Domain/Er-membership.jpg" height="500">
 
 ### Operator
-Operators are admin panel users. They can manage all data about the app in admin panel. There are some important rules about operators:
+Operators are users of the admin panel. They have the authority to manage all the data related to the app within the admin panel. There are some important business rules that apply to operator:
 - First name, last name, Username, password and email are required.
-- Email needs to validate.
+- Email must be valid.
 - Operator can have some Roles.
 
 ### Role
-Role is used to specify admin panel operator's access level. There are some important rules about roles:
+Role is used to specify operator's access level. There are some important business rules that apply to role:
 - Name is required.
 - Role can have some Permissions.
 
 ### Permission
-Each permission refer to a feature in admin panel that operator can use it to do something. There are some important rules about permissions:
-- Name, SystemName and GroupName are required. Name is for display, SystemName is for using in the code as access filters and GroupName is just to categorize permissions to display.
+Each permission corresponds to a specific feature in the admin panel that operators can use to perform certain actions. There are some important business rules that apply to permissions:
+- Name, SystemName and GroupName are required.
 
 ### Public Rules
-This document is just for developers how want to know more about the domain, and actually it's not a complete and real domain documentation so when you check the code you can see any other rules out of this doc, but you always can help us to make everything update.
+This document is just for developers how want to know more about the domain, and actually it's not a complete and real domain documentation so when you check the code you can see some other rules out of this doc, but you always can help us to make everything up to date.
 There are some public rules that must followed for each entity in the model:
-- Check null or empty for required items.
-- check input for string items to be valid. For example, first name and last name must just contain alphabet chars.
-- Check input for email and phone number and so on items to be valid.
-- Prevent duplicate data. For example, prevent to exist an organization with same name for an owner.
-- Some logical rules that must be done by any clean coder. For example, prevent to add data for an owner by another authorized owner.
+
+> 🔴**Please Note**: As refactoring into microservices was becoming challenging to manage, we made the decision to remove the Membership Bounded Context (BC) and all its related components, including the Admin Panel Client, from the source code. However, if you'd like to see how we implemented it, you can review the source code from this [last commit](https://github.com/hamed-shirbandi/TaskoMask/tree/af7f7418c7811ecf2db3bb9324bd070e37eb7a82) before it was removed.
 - ...
