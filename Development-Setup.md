@@ -52,5 +52,5 @@ This option allows you to run and debug the components directly within Visual St
 
 
 # How to run with Kubernetes
-Instructions for running TaskoMask with Kubernetes will be provided as soon as we complete the necessary configurations. We are actively working on this feature to enhance deployment options."
+Instructions for running TaskoMask with Kubernetes will be provided as soon as we complete the necessary configurations. We are actively working on this feature to enhance deployment options.
 
