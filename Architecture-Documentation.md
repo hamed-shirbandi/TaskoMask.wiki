@@ -16,42 +16,7 @@ We opted to segregate each service into Read and Write components, a decision ma
 
 ![Deployment architecture](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/deployment-architecture-v2.jpg)
 
+## Vertical Slice Architecture
+As seen in the diagram above, we initially adopted the Clean Architecture for implementing each microservice. However, after extracting all the microservices, we made the decision to refactor to a **Vertical Slice Architecture**. This choice was motivated by the increasing complexity of maintaining the source code, which had become challenging with the multitude of layers, abstractions and merge conflicts.
 
-## Clean Architecture
-As illustrated in the TaskoMask development architecture diagram, each service is built upon the Clean Architecture, as depicted in the following diagram
-
-![Clean-Architecture](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/Clean-Architecture.png)
-
-So, generally we have the following layers in each service:
-- Domain
-- Infrastructure
-- Application
-- API
-- Tests
-
-### Domain
-This layer contains the domain model for the services, we use Rich domain model following DDD concepts for the Write side and Anemic domain model to be used in the Read side.
-
-### Infrastructure
-Here we config all infrastructure stuff like Database and other cross-cutting concerns like object mapper, mediator, etc. Also, general configuration come from building blocks like message bus, logging, etc.
-
-
-### Application
-In this layer we mainly implement use cases. We use the benefits of Use Case Driven Development approach and vertical slice architecture. If you are not familiar with these approaches, we recommend you to have a look on following posts:
-- [Vertical Slice Architecture](https://jimmybogard.com/vertical-slice-architecture/)
-- [Feature Folder Structure](http://www.kamilgrzybek.com/design/feature-folders/)
-- [Use Case Driven Development by Valentina Cupać](https://www.youtube.com/watch?v=IZWLnn2fNko)
-
-### API
-This is the Presentation part of the services and contains a web API project. These API services are not accessible directly from the outside world and just can be used through API Gateways.
-
-### Tests
-It contains all Unit & Integration for the service.
-
-<!--
-## Command Request Pipeline
-![cmd pipeline](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/cmd-req-pipeline.jpg)
-
-## Query Request Pipeline
-![query pipeline](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/query-req-pipeline.jpg)
--->
+![Vertical Slice Architecture](https://github.com/hamed-shirbandi/TaskoMask/blob/master/docs/images/Architecture/vertical-slice-architecture.png)
