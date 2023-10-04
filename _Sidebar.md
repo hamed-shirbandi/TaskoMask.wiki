@@ -12,9 +12,9 @@
 
 **Architecture Documentation**
 - [Introduction](https://github.com/hamed-shirbandi/TaskoMask/wiki/Architecture-Documentation)
-- [Development Architecture](https://github.com/hamed-shirbandi/TaskoMask/wiki/Architecture-Documentation#taskomask-development-architecture)
-- [Deployment Architecture](https://github.com/hamed-shirbandi/TaskoMask/wiki/Architecture-Documentation#taskomask-deployment-architecture)
-- [Clean Architecture](https://github.com/hamed-shirbandi/TaskoMask/wiki/Architecture-Documentation#developing-services-using-clean-architecture)
+- [Development Architecture](https://github.com/hamed-shirbandi/TaskoMask/wiki/Architecture-Documentation#development-architecture)
+- [Deployment Architecture](https://github.com/hamed-shirbandi/TaskoMask/wiki/Architecture-Documentation#deployment-architecture)
+- [Vertical Slice Architecture](https://github.com/hamed-shirbandi/TaskoMask/wiki/Architecture-Documentation#vertical-slice-architecture)
 
 **User Guide Documentation**
 - [Website](https://github.com/hamed-shirbandi/TaskoMask/wiki/User-Guide-Documentation)
