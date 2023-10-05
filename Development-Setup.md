@@ -9,7 +9,7 @@ If you wish to run or debug specific components, you'll need to ensure that the 
 Navigate to the [/src/6-Docker/](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/6-Docker) directory using the command line interface (CLI).
 
 Execute the following commands:
-`...\src\6-Docker> docker-compose -f Infrastucture.yml up -d  `
+`...\src\6-Docker> docker-compose -f Infrastructure.yml up -d  `
 
 ## 2. Running Components without Debugging:
 
