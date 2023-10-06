@@ -6,22 +6,22 @@ Here, we offer three options to prepare the environment and launch TaskoMask com
 
 If you wish to run or debug specific components, you'll need to ensure that the environment is properly configured, as certain components have dependencies such as MongoDB, Redis, and more. Follow these steps to prepare the environment:
 
-Navigate to the [/src/6-Docker/](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/6-Docker) directory using the command line interface (CLI).
+Navigate to the [/src/7-Docker/](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/7-Docker) directory using the command line interface (CLI).
 
 Execute the following commands:
-`...\src\6-Docker> docker-compose -f Infrastructure.yml up -d  `
+`...\src\7-Docker> docker-compose -f Infrastructure.yml up -d  `
 
 ## 2. Running Components without Debugging:
 
 If you simply want to run all the components and their dependencies without the need for debugging, you can follow these steps:
 
-Navigate to the [/src/6-Docker/](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/6-Docker) directory using the command line interface (CLI).
+Navigate to the [/src/7-Docker/](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/7-Docker) directory using the command line interface (CLI).
 
 Execute the following commands:
 
-`...\src\6-Docker> docker-compose build `
+`...\src\7-Docker> docker-compose build `
 
-`...\src\6-Docker> docker-compose up -d`
+`...\src\7-Docker> docker-compose up -d`
 
 Then You can access various components of the application through the following URLs:
 
@@ -40,7 +40,7 @@ Then You can access various components of the application through the following 
 
 If you need to run and debug all the components within Visual Studio, you can follow these steps:
 
-- Modify the [launchSettings.json](https://github.com/hamed-shirbandi/TaskoMask/blob/master/src/6-Docker/launchSettings.json) file and set the desired services to start debugging in the default profile named "Docker Compose".
+- Modify the [launchSettings.json](https://github.com/hamed-shirbandi/TaskoMask/blob/master/src/7-Docker/launchSettings.json) file and set the desired services to start debugging in the default profile named "Docker Compose".
 - Select "docker-compose" as the debugging item from Visual Studio Debug items list.
 - Run the Debugger by pressing F5.
 
