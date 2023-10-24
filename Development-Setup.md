@@ -35,6 +35,8 @@ Then You can access various components of the application through the following 
 
 > **Seq Dashboard**:  https://localhost:5341
 
+ > For all services, you can access to their metrics with `/metrics` url. 
+ > For example, website metrics url is : `https://localhost:5009/metrics`
 
 ## 3. Running Components with Debugging through Visual Studio:
 
