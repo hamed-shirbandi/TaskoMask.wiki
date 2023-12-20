@@ -33,7 +33,7 @@ Then You can access various services of the application through the following UR
 
 > **User Panel**:  https://localhost:5011
 
-> **API Gateway**:  https://localhost:5001
+> **API Gateway**:  https://localhost:5001/swagger
 
 > **Seq Dashboard**:  https://localhost:5341
 
