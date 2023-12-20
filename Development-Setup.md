@@ -35,7 +35,7 @@ Then You can access various services of the application through the following UR
 
 > **API Gateway**:  https://localhost:5001/swagger
 
-> **Seq Dashboard**:  https://localhost:5341
+> **Seq Dashboard**:  http://localhost:5340/
 
  > For all services, you can access to their metrics with `/metrics` url. 
  > For example, website metrics url is : `https://localhost:5009/metrics`
