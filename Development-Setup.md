@@ -1,19 +1,21 @@
 # How to run with Docker Compose
-Here, we offer three options to prepare the environment and launch TaskoMask components using a Docker Compose file:
+Here, we offer three options to prepare the environment and launch TaskoMask services using a Docker Compose file:
 
 
-## 1. Running the Environment Independently:
+## 1. Running the Environment Independently and debug or run specific services through your IDE:
 
-If you wish to run or debug specific components, you'll need to ensure that the environment is properly configured, as certain components have dependencies such as MongoDB, Redis, and more. Follow these steps to prepare the environment:
+If you wish to run or debug specific services, you'll need to ensure that the environment is properly configured, as certain services have dependencies such as MongoDB, Redis, and more. Follow these steps to prepare the environment:
 
 Navigate to the [/src/7-Docker/](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/7-Docker) directory using the command line interface (CLI).
 
 Execute the following commands:
 `...\src\7-Docker> docker-compose -f Infrastructure.yml up -d  `
 
-## 2. Running Components without Debugging:
+Now, the environment is ready, and you can run or debug specific services through the IDE (Visual Studio, etc.).
 
-If you simply want to run all the components and their dependencies without the need for debugging, you can follow these steps:
+## 2. Running all services (TaskoMask application) without Debugging:
+
+If you simply want to run all the services and their dependencies without the need for debugging, you can follow these steps:
 
 Navigate to the [/src/7-Docker/](https://github.com/hamed-shirbandi/TaskoMask/tree/master/src/7-Docker) directory using the command line interface (CLI).
 
@@ -23,7 +25,7 @@ Execute the following commands:
 
 `...\src\7-Docker> docker-compose up -d`
 
-Then You can access various components of the application through the following URLs:
+Then You can access various services of the application through the following URLs:
 
 > **Website**:  https://localhost:5009
 
@@ -38,9 +40,9 @@ Then You can access various components of the application through the following 
  > For all services, you can access to their metrics with `/metrics` url. 
  > For example, website metrics url is : `https://localhost:5009/metrics`
 
-## 3. Running Components with Debugging through Visual Studio:
+## 3. Running all services (TaskoMask application) with Debugging through Visual Studio:
 
-If you need to run and debug all the components within Visual Studio, you can follow these steps:
+If you need to run and debug all the services within Visual Studio, you can follow these steps:
 
 - Modify the [launchSettings.json](https://github.com/hamed-shirbandi/TaskoMask/blob/master/src/7-Docker/launchSettings.json) file and set the desired services to start debugging in the default profile named "Docker Compose".
 - Select "docker-compose" as the debugging item from Visual Studio Debug items list.
@@ -48,7 +50,7 @@ If you need to run and debug all the components within Visual Studio, you can fo
 
 For more information, you can refer to [related articles](https://docs.microsoft.com/en-us/visualstudio/containers/launch-profiles?view=vs-2022) on Microsoft's documentation.
 
-This option allows you to run and debug the components directly within Visual Studio for a more integrated development experience.
+This option allows you to run and debug the service directly within Visual Studio for a more integrated development experience.
 
 ***
 
