@@ -37,8 +37,9 @@ Then You can access various services of the application through the following UR
 
 > **Seq Dashboard**:  http://localhost:5340/
 
- > For all services, you can access to their metrics with `/metrics` url. 
- > For example, website metrics url is : `https://localhost:5009/metrics`
+ > Metrics and tracing are exported to the below endpoint via OpenTelemetry: 
+
+ >  http://localhost:4317
 
 ## 3. Running all services (TaskoMask application) with Debugging through Visual Studio:
 
