@@ -70,7 +70,7 @@ Within each project, you can create boards to further categorize tasks into subc
 - Owner can add/delete/update boards.
 
 ### Card
-Within each board, you can create boards to further categorize tasks into subcategories. For example, in admin panel board we can have 3 cards like: to do, doing, done. There are some important business rules that apply to cards:
+Within each board, you can create cards to further categorize tasks into subcategories. For example, in admin panel board we can have 3 cards like: to do, doing, done. There are some important business rules that apply to cards:
 - Name, Description, BoardId and Type are required.
 - Valid values for Type are ToDo, Doing, Done.
 - Just organization owner can add/delete/update cards.
